@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--ink:#202522;--muted:#737b75;--green:#2d684d;--pale:#edf3ee;--line:#e5e9e5}
+*{box-sizing:border-box}body{margin:0;background:#fbfcfa;color:var(--ink);font-family:Manrope,Arial,sans-serif}
+.header{min-height:82px;padding:15px max(calc((100% - 1160px)/2),5%);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#fff;gap:25px}
+.logo{font-size:27px;font-weight:800;text-decoration:none;color:var(--ink);letter-spacing:-1.5px}.logo span{color:var(--green)}
+nav{display:flex;gap:27px}nav a,.admin-link{font-size:13px;text-decoration:none;color:#68716b;font-weight:700}nav a:hover,nav a.active{color:var(--green)}
+main{max-width:1160px;margin:auto;padding:0 20px}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:480px;gap:35px}
+.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--green)}h1{font-size:clamp(38px,5vw,58px);letter-spacing:-2.5px;line-height:1.08;margin:15px 0}
+h2{font-size:27px;letter-spacing:-1px;margin:8px 0 24px}h3{margin:0 0 8px;font-size:17px}.muted{color:var(--muted);line-height:1.8}
+.btn{display:inline-block;border:0;border-radius:8px;background:var(--green);color:white;padding:14px 21px;text-decoration:none;font:700 13px Manrope;cursor:pointer;margin-top:14px}.btn:hover{background:#214f39}
+.hero-art{height:310px;border-radius:22px;background:var(--pale);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.art-circle{width:205px;height:205px;border-radius:50%;background:#d2e2d5;color:var(--green);display:grid;place-items:center;font-size:100px;font-weight:800}
+.art-tag{position:absolute;bottom:22px;background:white;padding:10px 16px;border-radius:30px;font-size:11px;font-weight:700}
+.section{padding:35px 0 75px}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:25px}.section-head h2{margin:5px 0}
+.text-link{color:var(--green);font-size:13px;font-weight:800;text-decoration:none}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product-card{border:1px solid var(--line);border-radius:13px;background:white;overflow:hidden}
+.product-emoji{height:155px;background:#f0f4f0;display:grid;place-items:center;font-size:65px}.product-info{padding:19px}
+.product-info p{font-size:12px;color:var(--muted);min-height:35px;line-height:1.6}.product-info b{color:var(--green)}
+footer{border-top:1px solid var(--line);padding:25px 20px;text-align:center;color:var(--muted);font-size:11px}
+.page{padding-top:65px;padding-bottom:85px;min-height:calc(100vh - 150px)}.page>h1{font-size:46px}.narrow{max-width:900px}
+.info-panel{background:white;border:1px solid var(--line);border-radius:13px;padding:26px}.info-panel p{color:var(--muted);line-height:1.8;font-size:14px}
+.three-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:20px}.three-stats div{padding:22px;background:var(--pale);border-radius:10px;display:flex;flex-direction:column;gap:6px}
+.three-stats b{font-size:25px;color:var(--green)}.three-stats span{font-size:12px;color:var(--muted)}
+.contact-grid,.admin-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+label{display:block;font-size:12px;font-weight:700;margin:14px 0;color:#4d5750}
+input,textarea{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid var(--line);border-radius:7px;font:13px Manrope;background:#fcfdfb}
+input:focus,textarea:focus{outline:1px solid #8eae98}.admin-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.admin-item small{display:block;color:var(--muted);font-size:11px;margin-top:5px}.delete-btn{border:0;background:#fff0ed;color:#a83c2e;border-radius:6px;padding:8px 10px;cursor:pointer;font-weight:700;font-size:11px}
+.notice{padding:12px;border-radius:8px;background:#fff4df;color:#805a16;font-size:12px;line-height:1.6}.error{color:#a83c2e;font-size:12px}
+@media(max-width:760px){.header{padding:18px 5%;flex-wrap:wrap}.header nav{order:3;width:100%;overflow:auto;gap:17px;padding:5px 0}.hero{grid-template-columns:1fr;padding:55px 0}.hero-art{height:230px}.products{grid-template-columns:1fr 1fr}.contact-grid,.admin-layout{grid-template-columns:1fr}.page{padding-top:40px}.section-head{align-items:start;gap:12px;flex-direction:column}}
+@media(max-width:480px){.products{grid-template-columns:1fr}.three-stats{grid-template-columns:1fr}}
